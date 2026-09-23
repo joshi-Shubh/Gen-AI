@@ -1,0 +1,6 @@
+This is new line
+ Append operation take place
+Hello
+How are you
+I am fine
+Thank you
