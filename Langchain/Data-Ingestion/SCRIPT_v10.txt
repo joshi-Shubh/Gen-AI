@@ -1,0 +1,78 @@
+# Batana Oil v10 — "पापा का अफ़ेयर" (family comedy, native story) — SCRIPT v1, 30 Oct
+
+Format: 9:16, **about 60 s** + a 20 s cut. Same 2D graphic-novel stills + slow push-ins as v9, but warmer and more expressive
+(comedy). Voices: **Tanvi (19, the daughter) narrates**, plus short lines from **Mummy** and **Papa**. Product: **Batana Oil** only.
+
+## Why this story (research, 30 Oct)
+| Finding | What the script does |
+|---|---|
+| Indian micro-drama viewers' top genres are romance, **family drama and comedy** (Meta–Ormax 2026); ~30 min a day, mostly alone on the phone | A family comedy with a romance payoff (the parents) |
+| Micro-dramas: fast, a hook in the first seconds, a clear payoff | Hook in 3 s ("पापा का अफ़ेयर?"), a mis-heard line, a stake-out, a twist, a punchline |
+| Indian crime/mystery audiences want a **clear resolution** (Ormax) | The mystery is fully solved on screen |
+| Hair-oil stories that worked are about **relationships and the oiling ritual** (Dabur), not features | The payoff is Mummy oiling Papa's hair every night — the ritual becomes their romance |
+| Brand early = more sales; but you want it **not to feel like an ad** | The bottle is the **"evidence"** from frame 1 (in Papa's hand, in his bag), never pitched; the name is said **once, by Mummy**, inside the story |
+| Native ≠ disguised: the law (CCPA dark patterns 2023) bans hiding that it's an ad | A separate final card says **"ये कहानी काल्पनिक है। शीशी असली है।"** + offer; Meta shows "Sponsored" |
+
+## Native rules (keep it from feeling like an ad)
+- No price, offer, benefits or "ख़रीदें" inside the story. The story must work even if the last card is cut.
+- No corner logo, no packshot until the final card. The bottle appears only as a story object.
+- The product name is said once, by Mummy, reading the label — and **the bottle is on screen when it's said**.
+- The offer lives only on the final card, the Shop Now button and the caption.
+
+## Cast
+- **PAPA (Sunil, 48)** — bank clerk, a little plump, moustache, glasses; receding hairline and a thin crown; wears a cap in every photo.
+- **PAPA_AFTER** — the same face; fuller hairline and crown (moderate, natural). Used only in the anniversary photo.
+- **MUMMY (Rekha, 45)** — sharp, dramatic, loving; cotton saree, bindi.
+- **TANVI (19)** — the daughter, our narrator; ponytail, oversized hoodie, dry humour.
+- **CHINTU (13)** — the son; toy binoculars, takes "Operation Papa" very seriously. (No spoken lines.)
+
+## The film (~60 s)
+| # | ≈ time | Line (voice) | Picture (still) | On screen |
+|---|---|---|---|---|
+| 1 | 0:00 | **Tanvi:** हमारे घर में एक राज़ था… रोज़ रात ग्यारह बजे, पापा चुपके से छत पर जाते थे। | P01 Papa tiptoeing up the stairs at night, phone in one hand, **a small dark bottle** in the other | **रात 11:00** |
+| 2 | 0:05 | **Tanvi:** और एक रात, मम्मी ने उन्हें फुसफुसाते सुना — | P02 Mummy's ear pressed to the terrace door | — |
+| 3 | 0:08 | **Papa (whisper):** बस पाँच मिनट और, मेरी जान… कहीं मत जाना। | P02 (push-in) | caption |
+| 4 | 0:11 | **Mummy:** मेरी जान?! | P03 Mummy's shocked face | — |
+| 5 | 0:13 | **Tanvi:** फिर सबूत मिलने लगे — तकिये से एक अनजानी ख़ुशबू… हर नई फ़ोटो में टोपी… और ऑफ़िस बैग में एक छोटी-सी काली शीशी। | P04 Mummy sniffing the pillow → P05 photos, Papa in a cap in every one → P06 **the bottle** in his bag | **सबूत #1 · #2 · #3** |
+| 6 | 0:22 | **Mummy:** बच्चों… आज रात — ऑपरेशन पापा। | P07 Mummy briefing the kids like a police chief | **ऑपरेशन पापा** |
+| 7 | 0:25 | **Tanvi:** मैं, चिंटू और मम्मी — पानी की टंकी के पीछे। ठीक ग्यारह बजे पापा आए… फ़ोन पर एक वीडियो चलाया… और उसी शीशी से धीरे-धीरे सिर की मालिश करने लगे। | P08 the three hiding behind the water tank → P09 Papa under the moon, fingertips on his scalp, **the bottle on the ledge** | — |
+| 8 | 0:34 | **Papa (tender):** बस पाँच मिनट और, मेरी जान… | P09 (push-in) | caption |
+| 9 | 0:36 | **Mummy:** कौन है ये जान?! | P10 Mummy jumps out, Papa freezes, hands on his head | — |
+| 10 | 0:38 | **Papa (sheepish):** ये… मेरे बाल। पच्चीसवीं सालगिरह पर शादी वाली फ़ोटो जैसा दिखना था। | P11 Papa pointing at his thin crown → P12 the old wedding photo | — |
+| 11 | 0:44 | **Mummy (laughing, reading):** बटाना ऑयल… इसके लिए इतना ड्रामा? | P13 **Mummy holding the bottle, label clear** | — |
+| 12 | 0:47 | **Tanvi:** उस रात से, छत पर दो लोग जाते हैं। | P14 Mummy oiling Papa's hair under the moon, both laughing | disclaimer starts |
+| 13 | 0:50 | **Tanvi:** और तीन महीने बाद, सालगिरह की फ़ोटो में… पापा ने टोपी नहीं पहनी। | P15 the anniversary photo, the same pose as the wedding photo, **Papa's hair fuller**, no cap | **3 महीने बाद** |
+| 14 | 0:55 | **Tanvi (deadpan):** पापा का अफ़ेयर आज भी चल रहा है… मम्मी के साथ। | P16 the kids rolling their eyes; the parents laughing on the terrace behind | — |
+| 15 | 0:58 | **Tanvi:** वैसे… वो शीशी असली है। लिंक नीचे है। | **Final card** on P17 (the bottle on the terrace ledge, moonlight) | **ये कहानी काल्पनिक है। शीशी असली है।** · Batana Oil · **Buy 1 Get 1 Free** · SHOP NOW · लिंक नीचे |
+
+**Disclaimer** (2 lines, Hindi, from line 12 to the end, ≥ 4 s each): `काल्पनिक कहानी। परिणाम व्यक्ति-दर-व्यक्ति अलग हो सकते हैं।` / `केवल बाहरी उपयोग के लिए।`
+
+## The 20-second cut (test)
+| ≈ time | Line | Picture |
+|---|---|---|
+| 0:00 | Tanvi: रोज़ रात ग्यारह बजे, पापा चुपके से छत पर जाते थे… | P01 |
+| 0:03 | Papa: बस पाँच मिनट और, मेरी जान… / Mummy: कौन है ये जान?! | P09 → P10 |
+| 0:08 | Papa: ये… मेरे बाल। | P11 |
+| 0:10 | Mummy: बटाना ऑयल… इसके लिए इतना ड्रामा? | P13 |
+| 0:13 | Tanvi: पापा का अफ़ेयर आज भी चल रहा है… मम्मी के साथ। | P14 → P15 |
+| 0:17 | Tanvi: वैसे… वो शीशी असली है। लिंक नीचे है। | Final card |
+
+## Compliance
+- The hair: shown fuller only in the anniversary photo (your rule: show growth after the oil). **No line claims growth**; "मेरी जान, कहीं मत जाना" is Papa talking to his hair, a joke, not a claim.
+- Never say: "बाल उगेंगे / regrow", "hair fall बंद / रुकेगा", "गंजापन ठीक", "इलाज", "doctor recommended", "clinically proven".
+- Women are not villains or stereotypes: Mummy is the smart one who runs the investigation, and the twist is affection (ASCI gender guidelines).
+- No violence, no real people, nothing presented as a true story.
+- Risk you already accepted: a visible before → after can be read as a drug-type claim (ASCI/CDSCO); keep the change moderate.
+
+## Test plan
+| Arm | Ad |
+|---|---|
+| A | batana_v8 (story/song) |
+| C | batana_v9 main (documentary) |
+| D | batana_v9 22 s |
+| **E** | **this film (~60 s)** |
+| **F** | **the 20 s cut** |
+Judge on cost per purchase / ROAS first; hook rate and hold rate only explain why.
+
+## Before launch — you confirm
+1. **BOGO terms:** the second bottle is truly free (no extra charge, single price not raised); any limit is written on the landing page.
